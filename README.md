@@ -18,7 +18,7 @@ alias:      Hardik144
 role:       Full-Stack Developer + ML Explorer
 college:    SRM Institute of Science and Technology, Chennai
 degree:     B.Tech CSE (Big Data Analytics)  |  May 2027
-cgpa:       9.15 / 10
+cgpa:       9.22 / 10
 currently:  Building production-grade apps, hunting for internships
 open_to:    SWE Intern  ·  ML Intern  ·  DevOps Intern
 ```
