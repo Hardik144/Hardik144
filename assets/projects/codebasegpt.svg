@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" width="360" height="82">
+  <title>CODE SEARCH</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".8" fill="#b6ff45" opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#0b0a12"/>
+      <stop offset="1" stop-color="#0b0a12" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="82" fill="#0b0a12"/>
+  <rect width="360" height="82" fill="url(#dots)"/>
+  <rect width="300" height="82" fill="url(#fade)"/>
+  <g font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    <text x="16" y="46" fill="#b6ff45">01 /</text>
+    <text x="62" y="46" fill="white">CODE SEARCH</text>
+  </g>
+  <g stroke="#b6ff45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M223 22h14m7 0h21m-32 10h25m7 0h25m-57 10h12m8 0h16m-36 10h28m-38 10h17" opacity=".55"/>
+    <path d="M223 42h22m8 0h16"/>
+    <circle cx="299" cy="36" r="21" fill="#182412"/>
+    <path d="m313.8 50.8 15 15" stroke-width="5"/>
+    <path d="m295 30-6 6 6 6m8-12 6 6-6 6"/>
+  </g>
+</svg>

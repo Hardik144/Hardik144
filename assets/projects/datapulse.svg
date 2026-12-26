@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" width="360" height="82">
+  <title>SQL ANALYTICS</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".8" fill="#57e6ff" opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#0b0a12"/>
+      <stop offset="1" stop-color="#0b0a12" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="82" fill="#0b0a12"/>
+  <rect width="360" height="82" fill="url(#dots)"/>
+  <rect width="300" height="82" fill="url(#fade)"/>
+  <g font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    <text x="16" y="46" fill="#57e6ff">02 /</text>
+    <text x="62" y="46" fill="white">SQL ANALYTICS</text>
+  </g>
+  <g stroke="#57e6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M216 66v-8m12 8V52m12 14V41m12 25V46m12 20V50m12 16V41m12 25V31m12 35V37m12 29V26m12 40V22" opacity=".28" stroke-width="7" stroke-linecap="butt"/>
+    <path d="m216 50 24-18 24 10 24-20 12 6 24-15"/>
+    <g fill="#0b0a12">
+      <circle cx="240" cy="32" r="3"/><circle cx="264" cy="42" r="3"/>
+      <circle cx="288" cy="22" r="3"/><circle cx="324" cy="13" r="3"/>
+    </g>
+  </g>
+</svg>

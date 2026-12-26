@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" width="360" height="82">
+  <title>CAMPUS SAFETY</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".8" fill="#ff73d1" opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#0b0a12"/>
+      <stop offset="1" stop-color="#0b0a12" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="82" fill="#0b0a12"/>
+  <rect width="360" height="82" fill="url(#dots)"/>
+  <rect width="300" height="82" fill="url(#fade)"/>
+  <g font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    <text x="16" y="46" fill="#ff73d1">03 /</text>
+    <text x="62" y="46" fill="white">CAMPUS SAFETY</text>
+  </g>
+  <g stroke="#ff73d1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g opacity=".38" stroke-width="1">
+      <circle cx="277" cy="41" r="16"/><circle cx="277" cy="41" r="30"/>
+      <circle cx="277" cy="41" r="45"/><circle cx="277" cy="41" r="60"/>
+      <path d="M277 0v82m-68-41h136"/>
+    </g>
+    <path d="M277 41 307 0h30v41Z" fill="#ff73d1" fill-opacity=".18" stroke="none"/>
+    <path d="m277 41 30-41"/>
+    <g fill="#ff73d1"><circle cx="277" cy="41" r="3"/><circle cx="301" cy="23" r="3"/><circle cx="244" cy="58" r="2"/></g>
+  </g>
+</svg>

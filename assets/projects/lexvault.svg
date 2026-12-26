@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 82" width="360" height="82">
+  <title>DEPLOYMENT</title>
+  <defs>
+    <pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r=".8" fill="#b89aff" opacity=".32"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#0b0a12"/>
+      <stop offset="1" stop-color="#0b0a12" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="82" fill="#0b0a12"/>
+  <rect width="360" height="82" fill="url(#dots)"/>
+  <rect width="300" height="82" fill="url(#fade)"/>
+  <g font-family="monospace" font-size="13" font-weight="bold" letter-spacing="1">
+    <text x="16" y="46" fill="#b89aff">04 /</text>
+    <text x="62" y="46" fill="white">DEPLOYMENT</text>
+  </g>
+  <g stroke="#b89aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M216 41h108M233 41c15 0 9-20 24-20h32c14 0 8 20 24 20" opacity=".65"/>
+    <g fill="#161024">
+      <circle cx="216" cy="41" r="7"/><circle cx="270" cy="41" r="7"/>
+      <circle cx="270" cy="21" r="7"/><circle cx="324" cy="41" r="12"/>
+    </g>
+    <path d="m319 41 4 4 7-8"/>
+    <path d="M270 48v12h36" opacity=".5" stroke-dasharray="2 5"/>
+  </g>
+</svg>
